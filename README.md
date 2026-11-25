@@ -13,7 +13,7 @@ Quatre séances sur Zoom, de 8 h à 9 h 30, heure de Paris. Les enregistrements 
 | 1 | jeudi 29 octobre 2026 | Logarithmes et croissance |
 | 2 | jeudi 12 novembre 2026 | Résoudre un modèle économique : équilibre et optimisation |
 | 3 | jeudi 19 novembre 2026 | Équilibres et statique comparative |
-| 4 | jeudi 26 novembre 2026 | Révisions pour l’examen |
+| 4 | jeudi 26 novembre 2026 | Révisions sur l’examen de décembre 2025 |
 
 ## Documents
 
@@ -47,9 +47,9 @@ Enregistrement indisponible.
 
 [Voir l’enregistrement de la séance](https://hec-fr.zoom.us/rec/share/vYK155J5Q_IQEWhiphIQOdu0gSVRpAPoMXkgpfrSry5KYA0aqoTwuCpJvTs4Ra4t.wA7usqkuzgQkSqZe).
 
-### Séance 4 — Révisions pour l’examen
+### Séance 4 — Révisions sur l’examen de décembre 2025
 
-Supports à venir.
+[Lire les diapositives](https://arnauddyevre.github.io/mathematiques-macro-l3-2026/seances/04/index.html) · [Diapositives en pdf](https://arnauddyevre.github.io/mathematiques-macro-l3-2026/seances/04/cours.pdf).
 
 Les enregistrements des prochaines séances seront ajoutés lorsqu’ils seront disponibles.
 
@@ -59,4 +59,4 @@ Les enregistrements des prochaines séances seront ajoutés lorsqu’ils seront 
 Le programme s’adapte aux questions. Vous pouvez écrire à [dyevre@hec.fr](mailto:dyevre@hec.fr).
 Entre les séances, relisez les supports et revoyez les enregistrements. Aucun devoir supplémentaire n’est demandé.
 
-Version du 19 novembre 2026.
+Version du 25 novembre 2026.

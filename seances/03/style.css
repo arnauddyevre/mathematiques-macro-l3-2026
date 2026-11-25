@@ -1,4 +1,7 @@
 /* Séance 3 — calculs à gauche, explications à droite, comme à la séance 2. */
+/* Point d’arrêt du 19 novembre : premier bloc (d* ≈ 56 %) ; repère demandé le 25 novembre. */
+#dette-chiffres{overflow:hidden}
+#dette-chiffres::after{content:"Fin du cours 3";position:absolute;top:95px;right:-90px;width:400px;padding:10px 0;transform:rotate(45deg);background:#B45309;color:#fff;font:700 26px/1.2 Palatino,"Palatino Linotype","Book Antiqua",serif;text-align:center;white-space:nowrap;pointer-events:none;z-index:2}
 .seance3 i{font-style:italic}
 .seance3 .slide-body{display:flex;flex-direction:column}
 .seance3 .derivation{flex:1;min-height:0;display:flex;flex-direction:column;justify-content:space-evenly;gap:22px}
@@ -71,15 +74,6 @@
 .seance3 .math-solution .equation{font-size:37px;line-height:1.45}
 .seance3 .math-solution p{font-size:29px;line-height:1.35;margin:6px 0 0}
 
-/* Synthèse. */
-.seance3 .synthesis{width:100%;border-collapse:collapse;font-size:36px;line-height:1.4;margin-top:24px}
-.seance3 .synthesis th{font-size:26px;color:var(--muted);font-weight:400;text-align:left;padding:0 20px 16px}
-.seance3 .synthesis td{padding:64px 20px;border-top:1px solid var(--line);vertical-align:middle}
-.seance3 .synthesis td:first-child{color:var(--navy);font-weight:600;width:270px}
-.seance3 .synthesis .frac{font-size:.85em}
-.seance3 .synthesis-method{font-size:35px;line-height:1.4;margin:64px 0 0}
-.seance3 .synthesis-method strong{color:var(--navy);font-weight:600}
-
 /* Graphique interactif du ratio de dette stationnaire. */
 .seance3 .diagram-layout{display:grid;grid-template-columns:560px 820px;gap:40px;align-items:center;flex:1}
 .seance3 .diagram-copy{font-size:29px;line-height:1.35}
@@ -98,3 +92,24 @@
  .seance3 .print-reading{display:block;margin-top:14px!important}
  .seance3 .math-solution{opacity:1!important;visibility:visible!important}
 }
+
+/* Graphiques du chapitre 3 de macro, aux côtés du calcul correspondant. */
+.seance3 .croix-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 690px;
+  gap: 44px;
+  align-items: center;
+  flex: 1;
+}
+.seance3 .croix-calculs {
+  display: flex;
+  flex-direction: column;
+  justify-content: space-evenly;
+  height: 100%;
+  font-size: 30px;
+  line-height: 1.3;
+}
+.seance3 .croix-calculs p { margin: 0; }
+.seance3 .croix-calculs strong { color: var(--navy); }
+.seance3 .croix-calculs .equation { font-size: 36px; }
+.seance3 .croix-chart { width: 690px; height: 610px; }

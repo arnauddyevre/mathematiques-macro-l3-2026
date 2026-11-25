@@ -1,0 +1,45 @@
+/* Scène commune de 1600 × 900, même couverture et même palette que le soutien. */
+.plan-annale { background: var(--navy); color: white; padding: 50px 100px 0; }
+.plan-annale .slide-body { display: flex; align-items: center; }
+.plan-annale ol { margin: 0; padding-left: 60px; width: 100%; font-size: 47px; line-height: 1.28; }
+.plan-annale li { color: #b3c0d4; padding-left: 18px; margin: 34px 0; }
+.plan-annale li.active { color: white; font-weight: 700; }
+.plan-annale .slide-page-number { color: #c4ccdc; }
+.seance4 .question-ref { position: absolute; top: 18px; left: 177px; font-size: 20px; font-weight: 600; color: var(--muted); line-height: 1; }
+.seance4 .slide-head { margin-bottom: 26px; }
+.seance4 .slide-head h1 { font-size: 49px; }
+.seance4 .slide-body { display: flex; }
+.question-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); gap: 66px; align-items: center; }
+.question-layout .enonce, .question-layout .correction { display: grid; align-content: center; gap: 26px; min-width: 0; }
+.question-layout .correction { padding: 0 0 0 24px; }
+.question-layout p, .question-layout li { font-size: 31px; line-height: 1.3; margin: 0; }
+.question-layout .consigne { color: var(--navy); font-weight: 650; }
+.question-layout .reponse { font-size: 31px; }
+.question-layout .reponse strong { color: var(--navy); }
+.question-layout .formule { font-size: 34px; line-height: 1.45; font-variant-numeric: lining-nums; }
+.question-layout .formule + p, .question-layout p + .formule { margin-top: 8px; }
+.question-layout .formule sub, .question-layout .formule sup { font-size: .65em; line-height: 0; }
+.question-layout .valeur { display: inline-block; color: var(--navy); background: #eaf0f7; padding: 2px 12px; border-radius: 6px; }
+.fraction { display: inline-flex; align-items: stretch; vertical-align: middle; text-align: center; flex-direction: column; line-height: 1.15; margin: 0 .12em; }
+.fraction > :first-child { border-bottom: 1.5px solid; padding: 0 .14em .075em; }
+.fraction > :last-child { padding: .075em .14em 0; }
+.question-layout .donnees { margin: 0; display: grid; gap: 12px; font-size: 29px; line-height: 1.25; }
+.donnees > div { display: grid; grid-template-columns: 1fr auto; gap: 20px; align-items: baseline; }
+.donnees dt { color: var(--muted); }
+.donnees dd { margin: 0; color: var(--navy); font-weight: 600; text-align: right; }
+.question-layout .options { margin: 0; padding-left: 42px; }
+.question-layout .options li { margin-bottom: 12px; padding-left: 7px; }
+.options li::marker { font-weight: 700; color: var(--accent); }
+.question-layout.avec-graphe { grid-template-columns: minmax(0,1fr) 690px; gap: 32px; }
+.texte-graphe { min-width: 0; align-self: center; }
+.texte-graphe .correction { padding-left: 0; margin-top: 24px; }
+.texte-graphe .enonce, .texte-graphe .correction { gap: 18px; }
+.texte-graphe p { font-size: 29px; }
+.texte-graphe .formule { font-size: 32px; }
+.croix-chart { width: 690px; height: 610px; }
+.seance4 .source { font-size: 18px; }
+.seance4 .source a { color: inherit; }
+.taxe-controle { display: grid; grid-template-columns: auto minmax(130px,1fr); gap: 6px 18px; align-items: center; font-size: 24px; }
+.taxe-controle input { width: 100%; accent-color: var(--accent); }
+.taxe-controle output { grid-column: 1 / -1; color: var(--navy); font-weight: 600; font-size: 24px; }
+@media print { .taxe-controle input, .taxe-controle label { display: none; } }
