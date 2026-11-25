@@ -94,7 +94,7 @@
   Deck.on('dette-graphique', diagram);
   // Le moteur peut avoir déjà ouvert la diapositive avant le chargement de ce module.
   const opened = Deck.slideEl('dette-graphique');
-  if (opened?.classList.contains('is-active')) diagram.enter(opened);
+  if (opened?.matches('.is-active,.show-all')) diagram.enter(opened);
   window.addEventListener('beforeprint', () => { saved = { gap, deficit }; draw(REF); });
   window.addEventListener('afterprint', () => { if (saved) { draw(saved); saved = undefined; } });
 })();
@@ -181,6 +181,8 @@
   }
   for (const id of Object.keys(scenes)) {
     Deck.on(id, { step: (el, etape) => tracer(el, document.body.classList.contains('reading') ? 99 : etape) });
+    const el = Deck.slideEl(id);
+    if (el?.matches('.is-active,.show-all')) tracer(el, el.classList.contains('show-all') ? 99 : Deck.step);
   }
   // En lecture et à l’impression, chaque graphique montre la comparaison complète.
   new MutationObserver(() => {

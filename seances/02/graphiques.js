@@ -78,7 +78,7 @@
   Deck.on('diagramme-stationnaire',diagram);
   // Le moteur peut avoir déjà ouvert le fragment avant le chargement de ce module.
   const opened=Deck.slideEl('diagramme-stationnaire');
-  if(opened?.classList.contains('is-active'))diagram.enter(opened);
+  if(opened?.matches('.is-active,.show-all'))diagram.enter(opened);
   window.addEventListener('beforeprint',()=>{printPosition=position;draw(1);});
   window.addEventListener('afterprint',()=>{if(printPosition!==undefined){position=printPosition;draw();printPosition=undefined;}});
 })();

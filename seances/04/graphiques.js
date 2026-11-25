@@ -65,6 +65,8 @@
   });
   for (const id of ids) {
     Deck.on(id, { step(el, etape) { tracer(el, lecture() ? 99 : etape); } });
+    const el = Deck.slideEl(id);
+    if (el?.matches('.is-active,.show-all')) tracer(el, lecture() ? 99 : Deck.step);
   }
   document.addEventListener('input', event => {
     if (event.target.id === 'taux-ventes') tracer(event.target.closest('.slide'), 99);
