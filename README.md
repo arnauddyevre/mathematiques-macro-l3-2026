@@ -51,6 +51,8 @@ Enregistrement indisponible.
 
 [Lire les diapositives](https://arnauddyevre.github.io/mathematiques-macro-l3-2026/seances/04/index.html) · [Diapositives en pdf](https://arnauddyevre.github.io/mathematiques-macro-l3-2026/seances/04/cours.pdf).
 
+[Voir l’enregistrement de la séance](https://hec-fr.zoom.us/rec/share/jEYiQ77v-0w4hYOZ2nbGpxKfzo9OOPxJzMO_RVhniqOIppmwKMTl_MvMgKWYmgi3.yh7YTm2LqSnYGVXh).
+
 Les enregistrements des prochaines séances seront ajoutés lorsqu’ils seront disponibles.
 
 
