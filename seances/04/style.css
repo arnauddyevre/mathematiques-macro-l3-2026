@@ -8,6 +8,15 @@
 .seance4 .question-ref { position: absolute; top: 18px; left: 177px; font-size: 20px; font-weight: 600; color: var(--muted); line-height: 1; }
 .seance4 .slide-head { margin-bottom: 26px; }
 .seance4 .slide-head h1 { font-size: 49px; }
+#quatre-jours .slide-head { max-width: 1300px; }
+#quatre-jours h1 { text-wrap: balance; }
+#quatre-jours::after {
+  content: "fin du cours 4";
+  position: absolute; top: 95px; right: -90px; width: 400px; padding: 10px 0;
+  transform: rotate(45deg); background: #B45309; color: white;
+  font: 700 26px/1.2 var(--serif); text-align: center; white-space: nowrap;
+  pointer-events: none; z-index: 2;
+}
 .seance4 .slide-body { display: flex; }
 .question-layout { flex: 1; min-height: 0; display: grid; grid-template-columns: minmax(0,.94fr) minmax(0,1.06fr); gap: 66px; align-items: center; }
 .question-layout .enonce, .question-layout .correction { display: grid; align-content: center; gap: 26px; min-width: 0; }
